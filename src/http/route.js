@@ -102,13 +102,20 @@ export async function onReq(req, res) {
 
       try {
         let current = await getLiveChannel(uri)
-        let target = new URL(resource, current.streamUrl).href
+        const buildTarget = (streamUrl) => {
+          if (!resource.startsWith('secure:')) return new URL(resource, streamUrl).href
+          const stream = new URL(streamUrl)
+          const prefix = stream.pathname.match(/^(.*\/secure\/[^/]+\/)/)
+          if (!prefix) throw new Error('resolved stream URL has no secure token path')
+          return `${stream.origin}${prefix[1]}${resource.slice(7)}`
+        }
+        let target = buildTarget(current.streamUrl)
         try {
           await relayHls(res, target, current.embed, origin, uri)
         } catch (err) {
           if (!/upstream (401|403)/i.test(String(err.message || err))) throw err
           current = await getLiveChannel(uri, { refresh: true })
-          target = new URL(resource, current.streamUrl).href
+          target = buildTarget(current.streamUrl)
           await relayHls(res, target, current.embed, origin, uri)
         }
       } catch (err) {
