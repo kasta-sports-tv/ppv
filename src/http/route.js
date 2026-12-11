@@ -19,6 +19,20 @@ export async function onReq(req, res) {
   const loc = new URL(req.url ?? '/', `${protocol}://${req.headers.host}`)
   const { pathname, searchParams, origin } = loc
 
+  // Apply CORS to successful responses and to every error response as well.
+  // HLS players may request playlists, segments, byte ranges, and OPTIONS.
+  res.setHeader('Access-Control-Allow-Origin', '*')
+  res.setHeader('Access-Control-Allow-Methods', 'GET, HEAD, POST, OPTIONS')
+  res.setHeader('Access-Control-Allow-Headers', 'Origin, Accept, Content-Type, Range, X-Requested-With')
+  res.setHeader('Access-Control-Expose-Headers', 'Content-Length, Content-Range, Accept-Ranges')
+  res.setHeader('Access-Control-Max-Age', '86400')
+
+  if (req.method === 'OPTIONS') {
+    res.writeHead(204)
+    res.end()
+    return
+  }
+
   try {
     if (pathname === '/api/hls') {
       const target = searchParams.get('url')
