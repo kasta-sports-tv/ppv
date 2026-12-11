@@ -2,7 +2,8 @@ import { embedFromQuery, embedFromSource } from '../embed/context.js'
 import { relayHls } from '../relay/hls.js'
 import { resolveStream } from '../resolve/stream.js'
 import { resolveEmbedStreamUrl } from '../embed/decrypt.js'
-import { generatePlaylist, resolveLiveChannel } from '../playlist/iptv.js'
+import { generatePlaylist } from '../playlist/iptv.js'
+import { getLiveChannel } from '../resolve/live-cache.js'
 import { json, readBody, text } from './respond.js'
 import { serveStatic } from './static.js'
 
@@ -92,7 +93,32 @@ export async function onReq(req, res) {
       return
     }
 
-    // Per-channel live relay — resolves + proxies HLS on the fly.
+    // Stable event resource relay. Child playlists and segments use the event ID,
+    // so an expired signed URL can be replaced without changing the player URL.
+    if (pathname === '/live-resource') {
+      const uri = searchParams.get('event') || ''
+      const resource = searchParams.get('resource') || ''
+      if (!uri || !resource) return text(res, 400, 'event and resource required')
+
+      try {
+        let current = await getLiveChannel(uri)
+        let target = new URL(resource, current.streamUrl).href
+        try {
+          await relayHls(res, target, current.embed, origin, uri)
+        } catch (err) {
+          if (!/upstream (401|403)/i.test(String(err.message || err))) throw err
+          current = await getLiveChannel(uri, { refresh: true })
+          target = new URL(resource, current.streamUrl).href
+          await relayHls(res, target, current.embed, origin, uri)
+        }
+      } catch (err) {
+        text(res, 502, String(err.message || 'live resource relay failed'))
+      }
+      return
+    }
+
+    // Stable event entry point — resolve current provider URL and retry once
+    // with a fresh token if the upstream rejects the current signed URL.
     if (pathname.startsWith('/live/')) {
       let uri = pathname.slice(6)
       if (uri.endsWith('.m3u8')) uri = uri.slice(0, -5)
@@ -100,8 +126,14 @@ export async function onReq(req, res) {
       if (!uri) return text(res, 400, 'channel uri required')
 
       try {
-        const { streamUrl, embed } = await resolveLiveChannel(uri)
-        await relayHls(res, streamUrl, embed, origin)
+        let current = await getLiveChannel(uri)
+        try {
+          await relayHls(res, current.streamUrl, current.embed, origin, uri)
+        } catch (err) {
+          if (!/upstream (401|403)/i.test(String(err.message || err))) throw err
+          current = await getLiveChannel(uri, { refresh: true })
+          await relayHls(res, current.streamUrl, current.embed, origin, uri)
+        }
       } catch (err) {
         text(res, 502, String(err.message || 'stream resolution failed'))
       }
