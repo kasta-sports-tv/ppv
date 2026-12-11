@@ -48,7 +48,17 @@ function syncLiveMediaPlaylist(text) {
   return out.join('\n')
 }
 
-export function rewritePlaylist(text, base, embed, origin) {
+function eventResourceUrl(origin, eventUri, href, base) {
+  const target = new URL(href, base)
+  const baseDir = new URL('.', base)
+  const relative = target.pathname.startsWith(baseDir.pathname)
+    ? target.pathname.slice(baseDir.pathname.length) + target.search
+    : target.pathname + target.search
+  const params = new URLSearchParams({ event: eventUri, resource: relative })
+  return `${origin}/live-resource?${params}`
+}
+
+export function rewritePlaylist(text, base, embed, origin, eventUri = '') {
   const synced = syncLiveMediaPlaylist(text)
   const lines = synced.split('\n')
   const out = []
@@ -66,7 +76,7 @@ export function rewritePlaylist(text, base, embed, origin) {
           trimmed.replace(/URI="([^"]+)"/, (_, uri) => {
             const href = abs(uri, base)
             if (!shouldProxyPlaylistUri(href, base, embed)) return `URI="${uri}"`
-            return `URI="${relayUrl(origin, href, embed)}"`
+            return `URI="${eventUri ? eventResourceUrl(origin, eventUri, href, base) : relayUrl(origin, href, embed)}"`
           }),
         )
       } else {
@@ -76,7 +86,7 @@ export function rewritePlaylist(text, base, embed, origin) {
     }
     const href = abs(trimmed, base)
     if (!shouldProxyPlaylistUri(href, base, embed)) continue
-    out.push(relayUrl(origin, href, embed))
+    out.push(eventUri ? eventResourceUrl(origin, eventUri, href, base) : relayUrl(origin, href, embed))
     if (!isM3u8Resource(href)) segs += 1
   }
 
