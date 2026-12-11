@@ -21,7 +21,7 @@ async function relaySeg(url, embed) {
   return { status: 200, headers: segHdr(), body: segmentBody(up.body) }
 }
 
-async function relayReq(url, embed, origin) {
+async function relayReq(url, embed, origin, eventUri) {
   if (!isM3u8Resource(url)) return relaySeg(url, embed)
 
   const up = await upstreamFetch(url, embed)
@@ -29,14 +29,14 @@ async function relayReq(url, embed, origin) {
     return {
       status: 200,
       headers: { ...cors, 'Content-Type': 'application/vnd.apple.mpegurl' },
-      body: rewritePlaylist(up.body.toString('utf8'), url, embed, origin),
+      body: rewritePlaylist(up.body.toString('utf8'), url, embed, origin, eventUri),
     }
   }
   return { status: 200, headers: segHdr(), body: segmentBody(up.body) }
 }
 
-export async function relayHls(res, url, embed, origin) {
-  const out = await relayReq(url, embed, origin)
+export async function relayHls(res, url, embed, origin, eventUri = '') {
+  const out = await relayReq(url, embed, origin, eventUri)
   if (res.headersSent) return
   res.writeHead(out.status, out.headers)
   res.end(out.body)
