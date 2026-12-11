@@ -50,11 +50,9 @@ function syncLiveMediaPlaylist(text) {
 
 function eventResourceUrl(origin, eventUri, href, base) {
   const target = new URL(href, base)
-  const baseDir = new URL('.', base)
-  const relative = target.pathname.startsWith(baseDir.pathname)
-    ? target.pathname.slice(baseDir.pathname.length) + target.search
-    : target.pathname + target.search
-  const params = new URLSearchParams({ event: eventUri, resource: relative })
+  const secure = target.pathname.match(/\/secure\/[^/]+\/(.*)$/)
+  const resource = secure ? `secure:${secure[1]}${target.search}` : target.href
+  const params = new URLSearchParams({ event: eventUri, resource })
   return `${origin}/live-resource?${params}`
 }
 
