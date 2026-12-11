@@ -9,7 +9,14 @@ import { serveStatic } from './static.js'
 export async function onReq(req, res) {
   if (!req.headers.host) return text(res, 400, 'missing host')
 
-  const loc = new URL(req.url ?? '/', `http://${req.headers.host}`)
+  // Render terminates HTTPS before forwarding requests to the Node service.
+  // Trust the forwarded protocol so every generated HLS relay URL stays HTTPS.
+  const forwardedProto = String(req.headers['x-forwarded-proto'] || '')
+    .split(',')[0]
+    .trim()
+    .toLowerCase()
+  const protocol = forwardedProto === 'https' ? 'https' : 'http'
+  const loc = new URL(req.url ?? '/', `${protocol}://${req.headers.host}`)
   const { pathname, searchParams, origin } = loc
 
   try {
@@ -29,13 +36,13 @@ export async function onReq(req, res) {
       return json(res, 200, await resolveStream(await readBody(req).catch(() => null), origin))
     }
 
-    // New endpoint: resolve an embed URL directly (for substreams)
+    // Resolve an embed URL directly (for substreams).
     if (pathname === '/api/embed') {
       if (req.method !== 'POST') return json(res, 405, { error: 'POST required' })
       const body = await readBody(req).catch(() => null)
       const iframeUrl = body?.iframe
       if (!iframeUrl) return json(res, 400, { error: 'iframe url required' })
-      
+
       try {
         const embed = embedFromSource({ data: iframeUrl })
         const streamUrl = await resolveEmbedStreamUrl(embed)
@@ -71,9 +78,9 @@ export async function onReq(req, res) {
       return
     }
 
-    // Per-channel live relay — resolves + proxies HLS on the fly
+    // Per-channel live relay — resolves + proxies HLS on the fly.
     if (pathname.startsWith('/live/')) {
-      let uri = pathname.slice(6) // strip "/live/"
+      let uri = pathname.slice(6)
       if (uri.endsWith('.m3u8')) uri = uri.slice(0, -5)
       uri = decodeURIComponent(uri)
       if (!uri) return text(res, 400, 'channel uri required')
