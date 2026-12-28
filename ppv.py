@@ -17,7 +17,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urljoin, urlparse
 from urllib.request import Request, urlopen
 
-API_URL = "https://api.ppv.st/api/streams"
+API_URL = "https://tvapp1.pk/api/matches.json"
 PLAYLIST_HOST = "chatgpt.hereisman.net"
 CACHE_PATH = Path("data/cache.json")
 OUTPUT_PATH = Path("playlist.m3u")
@@ -107,31 +107,39 @@ def event_label(event):
     return f"PPV event {event_id}" if event_id is not None else "PPV event"
 
 
-def collect_embed_urls(value, parent_key="", found=None):
+def collect_embed_urls(value, parent_key="", found=None, stream_context=False):
+    """Collect URLs from stream/source/embed fields, including nested source objects."""
     if found is None:
         found = []
+
+    stream_tokens = ("iframe", "embed", "substream", "player", "stream", "source", "watch")
+    url_tokens = ("url", "src", "link", "href")
+
     if isinstance(value, dict):
         for key, child in value.items():
             key_lower = str(key).lower()
-            context = key_lower if any(
-                token in key_lower for token in ("iframe", "embed", "substream", "player")
-            ) else parent_key
-            collect_embed_urls(child, context, found)
+            context = stream_context or any(token in key_lower for token in stream_tokens)
+            if isinstance(child, str):
+                candidate = normalize_text(child.strip())
+                parsed = urlparse(candidate)
+                is_url_field = any(token in key_lower for token in url_tokens)
+                is_embed_field = any(token in key_lower for token in stream_tokens)
+                if (
+                    candidate.startswith(("https://", "http://"))
+                    and parsed.scheme in ("http", "https")
+                    and parsed.netloc
+                    and (is_url_field and context or is_embed_field)
+                    and not re.search(r"\.(?:png|jpe?g|webp|gif|svg|css|woff2?)(?:[?#]|$)", parsed.path, re.I)
+                ):
+                    found.append(candidate)
+            else:
+                collect_embed_urls(child, key_lower, found, context)
+
     elif isinstance(value, list):
         for child in value:
-            collect_embed_urls(child, parent_key, found)
-    elif isinstance(value, str):
-        key = parent_key.lower()
-        candidate = value.strip()
-        if (
-            candidate.startswith(("https://", "http://"))
-            and any(token in key for token in ("iframe", "embed", "substream", "player"))
-        ):
-            parsed = urlparse(candidate)
-            if parsed.scheme in ("http", "https") and parsed.netloc:
-                found.append(candidate)
-    return found
+            collect_embed_urls(child, parent_key, found, stream_context)
 
+    return found
 
 def extract_events(payload):
     records = []
