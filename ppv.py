@@ -2,10 +2,11 @@ import json
 import re
 from collections.abc import KeysView
 from functools import partial
+from urllib.parse import urljoin
 
 from selectolax.lexbor import LexborHTMLParser as HTMLParser
 
-from .utils import Cache, Event, Time, get_logger, leagues, network
+from utils import Cache, Event, Time, get_logger, leagues, network
 
 log = get_logger(__name__)
 
@@ -41,7 +42,9 @@ async def process_event(url: str, url_num: int) -> tuple[str | None, str | None]
         log.warning(f"URL {url_num}) No iframe source found.")
         return nones
 
-    elif not (iframe_src_data := await network.request(iframe_src, url_num, log=log)):
+    iframe_src = urljoin(url, iframe_src)
+
+    if not (iframe_src_data := await network.request(iframe_src, url_num, log=log)):
         return nones
 
     pattern = re.compile(r'const\s+source\s+=\s+"([^"]*)"', re.I)
@@ -100,7 +103,7 @@ async def get_events(cached_keys: KeysView[str]) -> list[Event]:
             Event(
                 sport=sport,
                 name=event_name,
-                link=href,
+                link=urljoin(BASE_URL + "/", href),
             )
         )
 
