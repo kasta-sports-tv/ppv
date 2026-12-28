@@ -12,11 +12,11 @@ log = get_logger(__name__)
 
 urls: dict[str, dict[str, str | float]] = {}
 
-TAG = "iSTRMEAST"
+TAG = "THETVAPP"
 
 CACHE_FILE = Cache(TAG, exp=14_400)
 
-BASE_URL = "https://streameast.cool/v2"
+BASE_URL = "https://new.thetvapp.plus"
 
 
 async def process_event(url: str, url_num: int) -> tuple[str | None, str | None]:
@@ -34,7 +34,7 @@ async def process_event(url: str, url_num: int) -> tuple[str | None, str | None]
 
     soup = HTMLParser(event_data.content)
 
-    if not (iframe := soup.css_first("iframe#wp_player")):
+    if not (iframe := (soup.css_first("iframe#wp_player") or soup.css_first("iframe[src]"))):
         log.warning(f"URL {url_num}) No iframe element found.")
         return nones
 
@@ -65,50 +65,40 @@ async def get_events(cached_keys: KeysView[str]) -> list[Event]:
         return events
 
     soup = HTMLParser(html_data.content)
+    seen: set[str] = set()
 
-    for link in soup.css("li.f1-podium--item > a.f1-podium--link"):
-        if not (li_item := link.parent):
+    # TheTVApp event pages use /tv-live/<sport>/<event>/<id> links.
+    for link in soup.css('a[href*="/tv-live/"]'):
+        href = link.attributes.get("href", "")
+        if not href:
             continue
 
-        elif not all(
-            values := [
-                li_item.css_first(x)
-                for x in (
-                    ".f1-podium--rank",
-                    ".card-live-pill",
-                    ".f1-podium--driver",
-                )
-            ]
-        ):
+        event_url = urljoin(BASE_URL + "/", href)
+        if event_url in seen:
+            continue
+        seen.add(event_url)
+
+        parts = [part for part in href.split("/") if part]
+        try:
+            live_index = parts.index("tv-live")
+            sport = parts[live_index + 1].replace("-", " ").upper()
+        except (ValueError, IndexError):
+            sport = "SPORT"
+
+        event_name = " ".join(link.text(strip=True).split())
+        event_name = re.sub(r"\\bwatch\\b|\\blive\\b", "", event_name, flags=re.I)
+        event_name = re.sub(r"^[^ ]+\\s+", "", event_name).strip(" •·|—-")
+        if not event_name:
+            event_name = " ".join(parts[-2:-1]).replace("-", " ").title()
+
+        key = f"[{sport}] {event_name} ({TAG})"
+        if key in cached_keys:
             continue
 
-        rank_elem, _, driver_elem = values
+        events.append(Event(sport=sport, name=event_name, link=event_url))
 
-        sport = rank_elem.text(strip=True)
-
-        event_name = driver_elem.text(strip=True)
-
-        if inner_span := driver_elem.css_first("span.d-md-inline"):
-            event_name = inner_span.text(strip=True)
-
-        event_name = " ".join(event_name.split())
-
-        if f"[{sport}] {event_name} ({TAG})" in cached_keys:
-            continue
-
-        elif not (href := link.attributes.get("href")):
-            continue
-
-        events.append(
-            Event(
-                sport=sport,
-                name=event_name,
-                link=urljoin(BASE_URL + "/", href),
-            )
-        )
-
+    log.info("Found %s TheTVApp event link(s)", len(events))
     return events
-
 
 async def scrape() -> None:
     cached_sources = CACHE_FILE.load()
