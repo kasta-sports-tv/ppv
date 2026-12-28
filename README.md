@@ -12,7 +12,7 @@ then checks the iframe page for the Clappr `const source` URL.
 
 - `playlist.m3u` — discovered stream URLs with the event iframe as Referer.
 - `data/cache.json` — discovered event URLs, cached for four hours. The cache tag is
-  separate from the previous StreamEast experiment.
+  separate from the previous TheTVApp experiment.
 
 ## Run
 
@@ -24,6 +24,6 @@ and commits the updated playlist and cache.
 ## Notes
 
 This is an initial compatibility experiment. The homepage link structure is different
-from StreamEast, so event discovery has been adapted. The player iframe structure and
+from TheTVApp, so event discovery has been adapted. The player iframe structure and
 the `const source` variable have not yet been confirmed on TheTVApp event pages.
 If the playlist is empty, inspect the Actions logs before changing the extractor.
