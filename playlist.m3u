@@ -1,8 +1,16 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[CFB] Tech vs Army● LIVEWatch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[CFB] Tech vs Army● LIVEWatch (THETVAPP)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63535
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63535/load-playlist
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[CFB] Virginia Tech vs Army (iSTRMEAST)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[CFB] Virginia Tech vs Army (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63535?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/63535/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[CFB] vs Duke5:00 PM ETDec 28Watch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[CFB] vs Duke5:00 PM ETDec 28Watch (THETVAPP)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63548
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63548/load-playlist
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[NCAA Men] FGCU vs Florida Tech Panthers (iSTRMEAST)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[NCAA Men] FGCU vs Florida Tech Panthers (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63538?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -11,6 +19,26 @@ https://chatgpt.hereisman.net/playlist/63538/load-playlist
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63534?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/63534/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[NCAA WOMEN] WomenDartmouth Big Green vs Vermont Catamounts● LIVEWatch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[NCAA WOMEN] WomenDartmouth Big Green vs Vermont Catamounts● LIVEWatch (THETVAPP)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63544
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63544/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[NCAA WOMEN] WomenGeorgia Bulldogs vs Georgia Southern Eagles● LIVEWatch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[NCAA WOMEN] WomenGeorgia Bulldogs vs Georgia Southern Eagles● LIVEWatch (THETVAPP)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63540
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63540/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[NCAA WOMEN] WomenKentucky Wildcats vs Kent State Golden Flashes● LIVEWatch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[NCAA WOMEN] WomenKentucky Wildcats vs Kent State Golden Flashes● LIVEWatch (THETVAPP)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63541
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63541/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[NCAA WOMEN] WomenNew Hampshire Wildcats vs Stonehill Skyhawks● LIVEWatch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[NCAA WOMEN] WomenNew Hampshire Wildcats vs Stonehill Skyhawks● LIVEWatch (THETVAPP)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63543
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63543/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[NCAA WOMEN] WomenStanford Cardinal vs Cal Poly Mustangs5:00 PM ETDec 28Watch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[NCAA WOMEN] WomenStanford Cardinal vs Cal Poly Mustangs5:00 PM ETDec 28Watch (THETVAPP)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63546
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63546/load-playlist
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[NCAA Women] Georgia Bulldogs vs Georgia Southern Eagles (iSTRMEAST)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[NCAA Women] Georgia Bulldogs vs Georgia Southern Eagles (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63540?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -27,10 +55,30 @@ https://chatgpt.hereisman.net/playlist/63539/load-playlist
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63536?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/63536/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[NCAA] MenLongwood Lancers vs Lynchburg College Hornets5:00 PM ETDec 28Watch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[NCAA] MenLongwood Lancers vs Lynchburg College Hornets5:00 PM ETDec 28Watch (THETVAPP)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63545
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63545/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[NCAA] MenOld Dominion Monarchs vs Charleston Southern Buccaneers5:00 PM ETDec 28Watch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[NCAA] MenOld Dominion Monarchs vs Charleston Southern Buccaneers5:00 PM ETDec 28Watch (THETVAPP)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63547
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63547/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[NCAA] MenPortland Pilots vs Evergreen State Geoducks5:00 PM ETDec 28Watch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[NCAA] MenPortland Pilots vs Evergreen State Geoducks5:00 PM ETDec 28Watch (THETVAPP)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63549
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63549/load-playlist
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[NHL] Minnesota Wild vs Vegas Golden Knights (iSTRMEAST)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[NHL] Minnesota Wild vs Vegas Golden Knights (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63537?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/63537/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[NHL] Wild vs Vegas Golden Knights● LIVEWatch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[NHL] Wild vs Vegas Golden Knights● LIVEWatch (THETVAPP)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63537
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63537/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[U20 WORLD CHAMPIONSHIP GROUP A] Junior Ice Hockey ChampionshipsSlovakia U20 vs USA U20● LIVEWatch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[U20 WORLD CHAMPIONSHIP GROUP A] Junior Ice Hockey ChampionshipsSlovakia U20 vs USA U20● LIVEWatch (THETVAPP)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63542
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63542/load-playlist
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[World Junior Ice Hockey Championships] Slovakia U20 vs USA U20 (iSTRMEAST)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[World Junior Ice Hockey Championships] Slovakia U20 vs USA U20 (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63542?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
