@@ -1,1 +1,74 @@
-{}
+{
+  "[World Junior Ice Hockey Championships] Slovakia U20 vs USA U20 (iSTRMEAST)": {
+    "source": "https://chatgpt.hereisman.net/playlist/63542/load-playlist",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://gooz.aapmains.net/new-stream-embed/63542?ad=111",
+    "timestamp": 1798489800.0,
+    "tvg-id": "Live.Event.us",
+    "link": "https://streameast.cool/world-junior-ice-hockey-championships/usa-u20-slovakia-u20/55073664"
+  },
+  "[NCAA Women] Georgia Bulldogs vs Georgia Southern Eagles (iSTRMEAST)": {
+    "source": "https://chatgpt.hereisman.net/playlist/63540/load-playlist",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://gooz.aapmains.net/new-stream-embed/63540?ad=111",
+    "timestamp": 1798489800.0,
+    "tvg-id": "Live.Event.us",
+    "link": "https://streameast.cool/ncaa-women/georgia-southern-eagles-georgia-bulldogs/54980288"
+  },
+  "[NCAA Women] Kentucky Wildcats vs Kent State Golden Flashes (iSTRMEAST)": {
+    "source": "https://chatgpt.hereisman.net/playlist/63541/load-playlist",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://gooz.aapmains.net/new-stream-embed/63541?ad=111",
+    "timestamp": 1798489800.0,
+    "tvg-id": "Live.Event.us",
+    "link": "https://streameast.cool/ncaa-women/kent-state-golden-flashes-kentucky-wildcats/54980320"
+  },
+  "[NCAA Men] FGCU vs Florida Tech Panthers (iSTRMEAST)": {
+    "source": "https://chatgpt.hereisman.net/playlist/63538/load-playlist",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://gooz.aapmains.net/new-stream-embed/63538?ad=111",
+    "timestamp": 1798489800.0,
+    "tvg-id": "Live.Event.us",
+    "link": "https://streameast.cool/ncaa-men/florida-tech-panthers-florida-gulf-coast-eagles/54979776"
+  },
+  "[CFB] Virginia Tech vs Army (iSTRMEAST)": {
+    "source": "https://chatgpt.hereisman.net/playlist/63535/load-playlist",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://gooz.aapmains.net/new-stream-embed/63535?ad=111",
+    "timestamp": 1798489800.0,
+    "tvg-id": "Live.Event.us",
+    "link": "https://streameast.cool/cfb/army-knights-virginia-tech-hokies/55036864"
+  },
+  "[NCAA Women] Old Dominion Monarchs vs Morgan State Bears (iSTRMEAST)": {
+    "source": "https://chatgpt.hereisman.net/playlist/63539/load-playlist",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://gooz.aapmains.net/new-stream-embed/63539?ad=111",
+    "timestamp": 1798489800.0,
+    "tvg-id": "Live.Event.us",
+    "link": "https://streameast.cool/ncaa-women/old-dominion-monarchs-morgan-state-bears/54980192"
+  },
+  "[NCAA Women] Virginia Tech Hokies vs Charleston Cougars (iSTRMEAST)": {
+    "source": "https://chatgpt.hereisman.net/playlist/63536/load-playlist",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://gooz.aapmains.net/new-stream-embed/63536?ad=111",
+    "timestamp": 1798489800.0,
+    "tvg-id": "Live.Event.us",
+    "link": "https://streameast.cool/ncaa-women/virginia-tech-hokies-charleston-cougars/54980224"
+  },
+  "[NHL] Minnesota Wild vs Vegas Golden Knights (iSTRMEAST)": {
+    "source": "https://chatgpt.hereisman.net/playlist/63537/load-playlist",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://gooz.aapmains.net/new-stream-embed/63537?ad=111",
+    "timestamp": 1798489800.0,
+    "tvg-id": "Live.Event.us",
+    "link": "https://streameast.cool/nhl/vegas-golden-knights-minnesota-wild/48770400"
+  },
+  "[NCAA Men] Jacksonville vs Fort Lauderdale Eagles (iSTRMEAST)": {
+    "source": "https://chatgpt.hereisman.net/playlist/63534/load-playlist",
+    "logo": "https://files.catbox.moe/jd3pxq.png",
+    "refer": "https://gooz.aapmains.net/new-stream-embed/63534?ad=111",
+    "timestamp": 1798489800.0,
+    "tvg-id": "Live.Event.us",
+    "link": "https://streameast.cool/ncaa-men/fort-lauderdale-eagles-jacksonville-dolphins/54978208"
+  }
+}
