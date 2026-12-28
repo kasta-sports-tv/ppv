@@ -9,10 +9,14 @@ async def main():
     try:
         await scrape()
         output = ["#EXTM3U"]
+        seen_sources = set()
         for name, item in sorted(urls.items()):
-            source = item.get("source")
-            if not source:
+            if not name.endswith("(THETVAPP)"):
                 continue
+            source = item.get("source")
+            if not source or source in seen_sources:
+                continue
+            seen_sources.add(source)
             title = name.replace('"', "'")
             logo = item.get("logo", "")
             referer = item.get("refer", "")
