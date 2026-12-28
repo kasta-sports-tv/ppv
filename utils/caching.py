@@ -1,5 +1,6 @@
 import json
 from pathlib import Path
+from .config import Time
 
 class Cache:
     def __init__(self, name: str, exp: int = 14400):
@@ -9,9 +10,16 @@ class Cache:
     def load(self):
         try:
             data = json.loads(self.file.read_text(encoding="utf-8"))
-            return data if isinstance(data, dict) else {}
         except (FileNotFoundError, json.JSONDecodeError):
             return {}
+        if not isinstance(data, dict):
+            return {}
+        now = Time.rn().timestamp()
+        return {
+            key: value for key, value in data.items()
+            if isinstance(value, dict)
+            and now - float(value.get("timestamp", 0)) < self.exp
+        }
 
     def write(self, data):
         self.file.parent.mkdir(parents=True, exist_ok=True)
