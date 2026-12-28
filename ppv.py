@@ -98,6 +98,7 @@ def clean_js_value(value: str) -> str:
 
 
 def stable_from_text(text: str, base_url: str) -> str | None:
+    text = text.replace(r"\/", "/").replace(r"\u0026", "&")
     for match in STABLE_RE.findall(text):
         candidate = clean_js_value(match)
         if candidate:
@@ -205,6 +206,12 @@ def make_playlist(entries: dict) -> str:
 
 
 def main() -> int:
+    CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+    if not CACHE_PATH.exists():
+        write_json(CACHE_PATH, {})
+    if not PLAYLIST_PATH.exists():
+        PLAYLIST_PATH.write_text("#EXTM3U\n", "utf-8")
+
     data = fetch_api()
     if not data:
         print("[ERROR] No catalog received; keeping previous playlist/cache.")
