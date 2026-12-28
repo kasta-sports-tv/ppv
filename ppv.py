@@ -112,7 +112,7 @@ def collect_embed_urls(value, parent_key="", found=None, stream_context=False):
     if found is None:
         found = []
 
-    stream_tokens = ("iframe", "embed", "substream", "player", "stream", "source", "watch")
+    stream_tokens = ("iframe", "embed", "substream", "player", "stream", "source", "watch", "channel", "provider")
     url_tokens = ("url", "src", "link", "href")
 
     if isinstance(value, dict):
@@ -267,8 +267,17 @@ def main():
 
     events = extract_events(payload)
     if not events:
-        log("WARNING: No event records with iframe/embed URLs were found in the API response.")
-        log("Top-level response type: " + type(payload).__name__)
+        log("WARNING: No event records with stream/embed URLs were recognized.")
+        if isinstance(payload, dict):
+            log("Top-level API keys: " + ", ".join(map(str, list(payload.keys())[:40])))
+        elif isinstance(payload, list):
+            log(f"Top-level API list contains {len(payload)} item(s)")
+            if payload and isinstance(payload[0], dict):
+                log("First record keys: " + ", ".join(map(str, list(payload[0].keys())[:60])))
+        sample_urls = URL_RE.findall(normalize_text(raw))
+        log(f"Diagnostic: found {len(sample_urls)} raw URL string(s) in JSON response")
+        for sample in sample_urls[:25]:
+            log("  API URL: " + sample[:300])
         write_outputs(old_cache)
         return 0
 
