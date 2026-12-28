@@ -102,7 +102,7 @@ async def get_events(cached_keys: KeysView[str]) -> list[Event]:
 
 
 async def scrape() -> None:
-    # Keep only TheTVApp records; discard legacy iSTRMEAST cache entries.
+    # Keep only records belonging to the active source.
     cached_sources = {
         k: v for k, v in CACHE_FILE.load().items()
         if k.endswith(f"({TAG})")
