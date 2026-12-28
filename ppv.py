@@ -100,6 +100,7 @@ async def get_events(cached_keys: KeysView[str]) -> list[Event]:
     log.info("Found %s TheTVApp event link(s)", len(events))
     return events
 
+
 async def scrape() -> None:
     cached_sources = CACHE_FILE.load()
 
