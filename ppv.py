@@ -112,7 +112,11 @@ def collect_embed_urls(value, parent_key="", found=None):
         found = []
     if isinstance(value, dict):
         for key, child in value.items():
-            collect_embed_urls(child, str(key).lower(), found)
+            key_lower = str(key).lower()
+            context = key_lower if any(
+                token in key_lower for token in ("iframe", "embed", "substream", "player")
+            ) else parent_key
+            collect_embed_urls(child, context, found)
     elif isinstance(value, list):
         for child in value:
             collect_embed_urls(child, parent_key, found)
