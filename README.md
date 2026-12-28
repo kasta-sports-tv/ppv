@@ -1,20 +1,22 @@
-# PPV stable playlist collector
+# StreamEast playlist collector
 
-This repository runs a manually triggered GitHub Actions job that reads the TheTVApp public matches catalog (`tvapp1.pk/api/matches.json`), checks each event embed, and looks only for stable playlist endpoints matching:
+This repository scrapes the public event listing at:
 
-`/playlist/<id>/load-playlist-multi`
+`https://streameast.cool/v2`
 
-It deliberately does **not** use temporary `.m3u8` URLs.
+The scraper reads event cards from the page, opens each event page, finds `iframe#wp_player`, opens the iframe, and extracts the Clappr `const source` URL.
 
 ## Output
 
-- `playlist.m3u` — M3U entries with the embed URL as Referer and a browser User-Agent.
-- `data/cache.json` — previously discovered stable endpoints, retained if a later scan cannot rediscover them.
+- `playlist.m3u` — discovered stream URLs with the event iframe as Referer.
+- `data/cache.json` — discovered event URLs, cached for four hours.
 
-## Run manually
+## Run
 
-Open **Actions → Update PPV stable playlist → Run workflow** and start the workflow when you want to refresh the playlist. No scheduled or automatic runs are configured.
+Open **Actions → Update StreamEast playlist → Run workflow**.
 
-## Important
+The workflow installs dependencies from `requirements.txt`, runs `ppv_runner.py`, and commits the updated playlist and cache.
 
-The workflow can publish an entry only if the PPV embed HTML or one of its referenced JavaScript files actually exposes a stable `load-playlist-multi` URL. If PPV uses a different runtime mechanism, the scan reports that no matching endpoint was found and preserves the previous cache. It never invents a playlist URL or substitutes a short-lived media URL.
+## Notes
+
+The source code extracts the `.m3u8` URL exposed by the event iframe. It does not discover a `load-playlist-multi` endpoint. Stream URLs may expire or stop working; the cache is refreshed after four hours.
