@@ -86,8 +86,8 @@ async def get_events(cached_keys: KeysView[str]) -> list[Event]:
             sport = "SPORT"
 
         event_name = " ".join(link.text(strip=True).split())
-        event_name = re.sub(r"\\bwatch\\b|\\blive\\b", "", event_name, flags=re.I)
-        event_name = re.sub(r"^[^ ]+\\s+", "", event_name).strip(" •·|—-")
+        event_name = re.sub(r"\bwatch\b|\blive\b", "", event_name, flags=re.I)
+        event_name = re.sub(r"^[^ ]+\s+", "", event_name).strip(" •·|—-")
         if not event_name:
             event_name = " ".join(parts[-2:-1]).replace("-", " ").title()
 
