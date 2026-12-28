@@ -1,6 +1,6 @@
 # PPV stable playlist collector
 
-This repository runs a manually triggered GitHub Actions job that reads the PPV.ST public event catalog, checks each event embed, and looks only for stable playlist endpoints matching:
+This repository runs a manually triggered GitHub Actions job that reads the TheTVApp public matches catalog (`tvapp1.pk/api/matches.json`), checks each event embed, and looks only for stable playlist endpoints matching:
 
 `/playlist/<id>/load-playlist-multi`
 
