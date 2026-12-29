@@ -130,7 +130,7 @@ async def get_event_record(link, index: int) -> dict | None:
             "away": away,
             "title": f"{home} vs {away}".strip(" vs"),
             "start_time": None,
-            "status": "live" if re.search(r"\\bLIVE\\b", link.text(separator=" ", strip=True), flags=re.I) else "upcoming",
+            "status": "live" if re.search(r"\bLIVE\b", link.text(separator=" ", strip=True), flags=re.I) else "upcoming",
             "channels": [],
             "streams": [],
             "event_url": event_url,
