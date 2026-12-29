@@ -1,166 +1,237 @@
 import json
 import re
-from collections.abc import KeysView
-from functools import partial
-from urllib.parse import urljoin
+from datetime import datetime
+from zoneinfo import ZoneInfo
+from urllib.parse import urljoin, urlparse
 
 from selectolax.lexbor import LexborHTMLParser as HTMLParser
 
-from utils import Cache, Event, Time, get_logger, leagues, network
+from utils import Cache, Time, get_logger, leagues, network
 
 log = get_logger(__name__)
 
-urls: dict[str, dict[str, str | float]] = {}
-
 TAG = "THETVAPP"
-
-CACHE_FILE = Cache(TAG, exp=14_400)
-
 BASE_URL = "https://new.thetvapp.plus"
+CACHE_FILE = Cache(TAG, exp=7 * 24 * 60 * 60)
+
+# The runner writes this list to matches.json.
+matches: list[dict] = []
 
 
-async def process_event(url: str, url_num: int) -> tuple[str | None, str | None]:
-    nones = None, None
+def clean_text(value: str) -> str:
+    return " ".join((value or "").split()).strip()
 
-    if not (
-        event_data := await network.request(
-            url,
-            url_num,
-            headers={"Referer": BASE_URL},
-            log=log,
-        )
-    ):
-        return nones
 
-    soup = HTMLParser(event_data.content)
+def event_id_from_url(url: str) -> str:
+    match = re.search(r"/(\d+)/?$", urlparse(url).path)
+    return match.group(1) if match else url
 
-    if not (iframe := (soup.css_first("iframe#wp_player") or soup.css_first("iframe[src]"))):
-        log.warning(f"URL {url_num}) No iframe element found.")
-        return nones
 
-    elif not (iframe_src := iframe.attributes.get("src")):
-        log.warning(f"URL {url_num}) No iframe source found.")
-        return nones
+def parse_card_text(text: str, sport_slug: str) -> tuple[str, str, str]:
+    text = clean_text(text)
+    text = re.sub(r"\s*(?:●\s*)?LIVE\s*Watch\s*$", "", text, flags=re.I)
+    text = re.sub(r"\s*Watch\s*$", "", text, flags=re.I)
 
-    iframe_src = urljoin(url, iframe_src)
+    # Homepage cards begin with a category label (NBA, NHL, NCAA Men, etc.).
+    category = sport_slug.replace("-", " ").upper()
+    if text:
+        text = re.sub(r"^(?:NBA|MLB|NHL|NFL|CFB|NCAAF|NCAAB|F1|WWE|MMA|BOXING|SOCCER|NCAA\s+(?:MEN|WOMEN)|WORLD JUNIOR ICE HOCKEY CHAMPIONSHIPS)\s+", "", text, flags=re.I)
 
-    if not (iframe_src_data := await network.request(iframe_src, url_num, log=log)):
-        return nones
+    # Remove the displayed start time/date from the end of upcoming cards.
+    text = re.sub(
+        r"\s+\d{1,2}:\d{2}\s*(?:AM|PM)\s*ET(?:\s+[A-Za-z]{3}\s+\d{1,2})?\s*$",
+        "",
+        text,
+        flags=re.I,
+    )
+    text = clean_text(text)
+    if " vs " in text.lower():
+        home, away = re.split(r"\s+vs\s+", text, maxsplit=1, flags=re.I)
+    else:
+        home, away = text, ""
+    return category, clean_text(home), clean_text(away)
+
+
+def parse_start_time(text: str) -> str | None:
+    match = re.search(
+        r"Date:\s*(\d{4}-\d{2}-\d{2})\s+(\d{1,2}:\d{2})\s*ET",
+        text,
+        flags=re.I,
+    )
+    if not match:
+        return None
+    try:
+        dt = datetime.strptime(
+            f"{match.group(1)} {match.group(2)}", "%Y-%m-%d %H:%M"
+        ).replace(tzinfo=ZoneInfo("America/New_York"))
+        return dt.isoformat()
+    except ValueError:
+        return None
+
+
+async def extract_stream(event_url: str, event_html: str, url_num: int) -> tuple[str | None, str | None]:
+    soup = HTMLParser(event_html)
+    iframe = soup.css_first("iframe#wp_player") or soup.css_first("iframe[src]")
+    if not iframe:
+        return None, None
+
+    iframe_src = iframe.attributes.get("src")
+    if not iframe_src:
+        return None, None
+
+    iframe_src = urljoin(event_url, iframe_src)
+    iframe_data = await network.request(iframe_src, url_num, log=log)
+    if not iframe_data:
+        return None, iframe_src
 
     pattern = re.compile(r'const\s+source\s+=\s+"([^"]*)"', re.I)
+    match = pattern.search(iframe_data.text)
+    if not match:
+        log.info("Event %s has a player iframe but no stream source yet", url_num)
+        return None, iframe_src
 
-    if not (match := pattern.search(iframe_src_data.text)):
-        log.warning(f"URL {url_num}) No Clappr source found.")
-        return nones
-
-    log.info(f"URL {url_num}) Captured M3U8")
-
-    return json.loads(f'"{match[1]}"'), iframe_src
+    try:
+        return json.loads(f'"{match[1]}"'), iframe_src
+    except json.JSONDecodeError:
+        return match[1], iframe_src
 
 
-async def get_events(cached_keys: KeysView[str]) -> list[Event]:
-    events: list[Event] = []
+async def get_event_record(link, index: int) -> dict | None:
+    href = link.attributes.get("href", "")
+    if not href:
+        return None
 
-    if not (html_data := await network.request(BASE_URL, log=log)):
-        return events
+    event_url = urljoin(BASE_URL + "/", href)
+    parts = [part for part in urlparse(event_url).path.split("/") if part]
+    try:
+        live_index = parts.index("tv-live")
+        sport_slug = parts[live_index + 1]
+    except (ValueError, IndexError):
+        sport_slug = "sport"
 
-    soup = HTMLParser(html_data.content)
-    seen: set[str] = set()
+    category, home, away = parse_card_text(link.text(separator=" ", strip=True), sport_slug)
+    event_id = event_id_from_url(event_url)
 
-    # TheTVApp event pages use /tv-live/<sport>/<event>/<id> links.
-    for link in soup.css('a[href*="/tv-live/"]'):
-        href = link.attributes.get("href", "")
-        if not href:
-            continue
+    page = await network.request(
+        event_url, index, headers={"Referer": BASE_URL}, log=log
+    )
+    if not page:
+        log.warning("Could not load event page: %s", event_url)
+        return None
 
-        event_url = urljoin(BASE_URL + "/", href)
-        if event_url in seen:
-            continue
-        seen.add(event_url)
+    page_soup = HTMLParser(page.content)
+    page_text = clean_text(page_soup.body.text(separator=" ", strip=True) if page_soup.body else page_soup.text())
+    heading = page_soup.css_first("h1")
+    page_title = clean_text(heading.text()) if heading else ""
 
-        parts = [part for part in href.split("/") if part]
-        try:
-            live_index = parts.index("tv-live")
-            sport = parts[live_index + 1].replace("-", " ").upper()
-        except (ValueError, IndexError):
-            sport = "SPORT"
+    matchup = re.search(r"(.+?)\s+vs\s+(.+)", page_title, flags=re.I)
+    if matchup:
+        # The homepage card usually contains fuller team names; keep it when available.
+        if not home:
+            home = clean_text(matchup.group(1))
+        if not away:
+            away = clean_text(matchup.group(2))
 
-        event_name = " ".join(link.text(strip=True).split())
-        event_name = re.sub(r"\bwatch\b|\blive\b", "", event_name, flags=re.I)
-        event_name = re.sub(r"^[^ ]+\s+", "", event_name).strip(" •·|—-")
-        if not event_name:
-            event_name = " ".join(parts[-2:-1]).replace("-", " ").title()
+    league_match = re.search(r"League:\s*(.+?)(?:\s+Broadcast Channels:|$)", page_text, flags=re.I)
+    league = clean_text(league_match.group(1)) if league_match else category
 
-        key = f"[{sport}] {event_name} ({TAG})"
-        if key in cached_keys:
-            continue
+    start_time = parse_start_time(page_text)
+    if not start_time:
+        # Fallback to the time/date printed on the homepage card; do not guess a year/timezone.
+        start_time = None
 
-        events.append(Event(sport=sport, name=event_name, link=event_url))
+    status = "live" if re.search(r"\bLIVE\b", page_text, flags=re.I) else "upcoming"
+    if re.search(r"\b(final|finished|completed)\b", page_text, flags=re.I):
+        status = "finished"
 
-    log.info("Found %s TheTVApp event link(s)", len(events))
-    return events
+    channels_match = re.search(
+        r"Broadcast Channels:\s*(.+?)(?:\s+(?:©|Event Information|$))",
+        page_text,
+        flags=re.I,
+    )
+    channels_text = clean_text(channels_match.group(1)) if channels_match else ""
+    channels = [clean_text(x) for x in re.split(r"[,|/]", channels_text) if clean_text(x)]
+
+    source, iframe = await extract_stream(event_url, page.content, index)
+    if source:
+        status = "live" if status != "finished" else status
+
+    tvg_id, logo = leagues.get_tvg_info(category, f"{home} vs {away}")
+    return {
+        "id": event_id,
+        "sport": category,
+        "league": league,
+        "home": home,
+        "away": away,
+        "title": page_title or f"{home} vs {away}".strip(" vs"),
+        "start_time": start_time,
+        "status": status,
+        "channels": channels,
+        "streams": ([{
+            "url": source,
+            "referer": iframe,
+        }] if source else []),
+        "event_url": event_url,
+        "logo": logo,
+        "tvg_id": tvg_id or "Live.Event.us",
+        "source": TAG,
+        "updated_at": Time.rn().isoformat(),
+    }
 
 
 async def scrape() -> None:
-    # Keep only records belonging to the active source.
-    cached_sources = {
-        k: v for k, v in CACHE_FILE.load().items()
-        if k.endswith(f"({TAG})")
+    global matches
+
+    log.info('Scanning TheTVApp schedule at "%s"', BASE_URL)
+    homepage = await network.request(BASE_URL, log=log)
+    if not homepage:
+        log.error("Homepage request failed; keeping the previous JSON data.")
+        return
+
+    soup = HTMLParser(homepage.content)
+    links = soup.css('a[href*="/tv-live/"]')
+    seen: set[str] = set()
+    records: list[dict] = []
+
+    # Revisit every listed event on each run. This is important: a scheduled
+    # event may receive its player only shortly before kickoff.
+    for index, link in enumerate(links, start=1):
+        href = link.attributes.get("href", "")
+        event_url = urljoin(BASE_URL + "/", href)
+        if not href or event_url in seen:
+            continue
+        seen.add(event_url)
+
+        record = await network.safe_process(
+            get_event_record,
+            link=link,
+            index=index,
+            timeout_return=None,
+            semaphore=network.HTTP_S,
+            log=log,
+        )
+        if record:
+            records.append(record)
+            log.info(
+                "Event %s: %s vs %s | %s | streams=%s",
+                record["id"], record["home"], record["away"],
+                record["status"], len(record["streams"]),
+            )
+
+    # Keep the latest homepage snapshot, deduplicated by TheTVApp event ID.
+    by_id = {item["id"]: item for item in records}
+    matches = sorted(
+        by_id.values(),
+        key=lambda item: item.get("start_time") or "9999",
+    )
+
+    cache_data = {
+        f'{item["id"]} ({TAG})': {
+            **item,
+            "timestamp": Time.rn().timestamp(),
+        }
+        for item in matches
     }
-
-    valid_sources = {k: v for k, v in cached_sources.items() if v.get("source")}
-
-    valid_count = cached_count = len(valid_sources)
-
-    urls.update(valid_sources)
-
-    log.info(f"Loaded {cached_count} event(s) from cache")
-
-    log.info(f'Scraping from "{BASE_URL}"')
-
-    if events := await get_events(cached_sources.keys()):
-        log.info(f"Processing {len(events)} new URL(s)")
-
-        now = Time.rn()
-
-        for i, ev in enumerate(events, start=1):
-            handler = partial(
-                process_event,
-                url=ev.link,
-                url_num=i,
-            )
-
-            source, iframe = await network.safe_process(
-                handler,
-                url_num=i,
-                timeout_return=(None, None),
-                semaphore=network.HTTP_S,
-                log=log,
-            )
-
-            key = f"[{ev.sport}] {ev.name} ({TAG})"
-
-            tvg_id, logo = leagues.get_tvg_info(ev.sport, ev.name)
-
-            entry = {
-                "source": source,
-                "logo": logo,
-                "refer": iframe,
-                "timestamp": now.timestamp(),
-                "tvg-id": tvg_id or "Live.Event.us",
-                "link": ev.link,
-            }
-
-            cached_sources[key] = entry
-
-            if source:
-                valid_count += 1
-
-                urls[key] = entry
-
-        log.info(f"Collected and cached {valid_count - cached_count} new event(s)")
-
-    else:
-        log.info("No new events found")
-
-    CACHE_FILE.write(cached_sources)
+    CACHE_FILE.write(cache_data)
+    log.info("Collected %s unique event(s), %s with streams",
+             len(matches), sum(bool(x["streams"]) for x in matches))
