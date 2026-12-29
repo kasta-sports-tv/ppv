@@ -144,7 +144,7 @@ async def get_event_record(link, index: int) -> dict | None:
         # Fallback to the time/date printed on the homepage card; do not guess a year/timezone.
         start_time = None
 
-    status = "live" if re.search(r"\bLIVE\b", page_text, flags=re.I) else "upcoming"
+    status = "live" if re.search(r"\bLIVE\b", link.text(separator=" ", strip=True), flags=re.I) else "upcoming"
     if re.search(r"\b(final|finished|completed)\b", page_text, flags=re.I):
         status = "finished"
 
