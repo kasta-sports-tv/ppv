@@ -1,29 +1,36 @@
-# TheTVApp playlist collector
+# TheTVApp match collector
 
-Experimental scraper source:
+Source: https://new.thetvapp.plus/
 
-`https://new.thetvapp.plus/`
-
-The scraper scans the public homepage for event links matching
-`/tv-live/<sport>/<event>/<id>`, opens each event page, looks for a player iframe,
-then checks the iframe page for the Clappr `const source` URL.
+The collector scans TheTVApp's public schedule, including **Live now** and
+**Upcoming** event cards. It opens each event page to collect its matchup,
+league, scheduled start time, broadcast channels and any available player
+stream.
 
 ## Output
 
-- `playlist.m3u` — discovered stream URLs with the event iframe as Referer.
-- `data/cache.json` — discovered event URLs, cached for four hours. The cache tag is
-  separate from the previous TheTVApp experiment.
+- `matches.json` — primary output: one JSON object per event, whether or not
+  a player is available yet.
+- `playlist.m3u` — compatibility output containing only events with a
+  discovered stream.
+- `data/cache.json` — latest event snapshot, keyed by TheTVApp event ID.
 
-## Run
+Each event contains an ID, sport/category, league, home and away teams,
+start time (Eastern Time with UTC offset), status, broadcast channels,
+event page URL and a `streams` array. The array remains empty until a stream
+is detected. The scraper revisits listed events on every run so a stream
+added shortly before kickoff can be attached to the existing event ID.
 
-Open **Actions → Update TheTVApp playlist → Run workflow**.
+## Updates
 
-The workflow installs dependencies from `requirements.txt`, runs `ppv_runner.py`,
-and commits the updated playlist and cache.
+GitHub Actions runs every five minutes and can also be started manually from
+**Actions → Update TheTVApp matches → Run workflow**.
+
+The workflow installs dependencies, runs `ppv_runner.py`, and commits the
+updated JSON, compatibility playlist and cache.
 
 ## Notes
 
-This is an initial compatibility experiment. The homepage link structure is different
-from TheTVApp, so event discovery has been adapted. The player iframe structure and
-the `const source` variable have not yet been confirmed on TheTVApp event pages.
-If the playlist is empty, inspect the Actions logs before changing the extractor.
+The schedule is a live snapshot of the events currently listed by TheTVApp.
+Event times and availability can change. A missing start time is left as
+`null` rather than guessed. Stream availability is not guaranteed.
