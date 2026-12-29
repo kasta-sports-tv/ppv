@@ -1,33 +1,141 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[CFB] Carolina vs East Carolina● LIVEWatch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[CFB] Carolina vs East Carolina● LIVEWatch (THETVAPP)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63598
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63598/load-playlist
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[CFB] vs Oklahoma St.5:30 PM ETDec 29Watch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[CFB] vs Oklahoma St.5:30 PM ETDec 29Watch (THETVAPP)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63614
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63614/load-playlist
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[CHAMPIONSHIP] vs West Ham United● LIVEWatch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[CHAMPIONSHIP] vs West Ham United● LIVEWatch (THETVAPP)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63611
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63611/load-playlist-multi
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[LIGA PORTUGAL BETCLIC] Portugal BetclicBenfica vs Sporting CP● LIVEWatch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[LIGA PORTUGAL BETCLIC] Portugal BetclicBenfica vs Sporting CP● LIVEWatch (THETVAPP)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63612
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63612/load-playlist-multi
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[NCAA WOMEN] WomenWisconsin Badgers vs USC Trojans● LIVEWatch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[NCAA WOMEN] WomenWisconsin Badgers vs USC Trojans● LIVEWatch (THETVAPP)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63608
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63608/load-playlist
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[NCAA] MenCincinnati Bearcats vs Bethune-Cookman Wildcats5:00 PM ETDec 29Watch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[NCAA] MenCincinnati Bearcats vs Bethune-Cookman Wildcats5:00 PM ETDec 29Watch (THETVAPP)
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Cincinnati Bearcats vs Bethune-Cookman Wildcat" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Cincinnati Bearcats vs Bethune-Cookman Wildcat
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63613
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/63613/load-playlist
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[PREMIER LEAGUE] LeagueEverton vs Manchester City● LIVEWatch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[PREMIER LEAGUE] LeagueEverton vs Manchester City● LIVEWatch (THETVAPP)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63609
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Clemson vs Oklahoma St." tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="CFB",Clemson vs Oklahoma St.
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63614
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63609/load-playlist-multi
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[U20 WORLD CHAMPIONSHIP GROUP A] Junior Ice Hockey ChampionshipsFinland U20 vs USA U20● LIVEWatch (THETVAPP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[U20 WORLD CHAMPIONSHIP GROUP A] Junior Ice Hockey ChampionshipsFinland U20 vs USA U20● LIVEWatch (THETVAPP)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63610
+https://chatgpt.hereisman.net/playlist/63614/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Maryland Baltimore County Retrievers vs Coppin State Eagle" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Maryland Baltimore County Retrievers vs Coppin State Eagle
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63644
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/63610/load-playlist
+https://chatgpt.hereisman.net/playlist/63644/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Michigan Wolverines vs Michigan State Spartan" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA, Women",Michigan Wolverines vs Michigan State Spartan
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63616
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63616/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Penn State Lady Lions vs Purdue Boilermaker" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA, Women",Penn State Lady Lions vs Purdue Boilermaker
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63619
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63619/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="South Carolina Gamecocks vs South Carolina State Bulldog" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",South Carolina Gamecocks vs South Carolina State Bulldog
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63620
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63620/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Rutgers Scarlet Knights vs Delaware State Hornet" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Rutgers Scarlet Knights vs Delaware State Hornet
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63617
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63617/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Florida State Seminoles vs Syracuse Orange" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Florida State Seminoles vs Syracuse Orange
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63615
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63615/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Norway U20 vs Canada U20" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="World Junior Ice Hockey Championships, Group B window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = "btn m-2 bb-btn" } document.getElementById('cx-iframe').src = 'https://gooz.aapmains.net/new-stream-embed/' + streamId document.getElementById('stream-btn-' + streamId).className = "selected-link btn m-2 bb-btn" } © 2026 TheTVApp. All rights reserved. Terms of Use Privacy Policy DMCA Contact Us About Us window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-97RQB7GYLC');",Norway U20 vs Canada U20
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63621
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63621/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Brown Bears vs Maine Black Bear" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Brown Bears vs Maine Black Bear
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63645
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63645/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Florida Gators vs LIU Shark" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Florida Gators vs LIU Shark
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63618
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63618/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Ohio State Buckeyes vs Oregon Duck" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA, Women",Ohio State Buckeyes vs Oregon Duck
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63622
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63622/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Albany Great Danes vs Columbia Lion" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Albany Great Danes vs Columbia Lion
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63648
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63648/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Maryland Terrapins vs Radford Highlander" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Maryland Terrapins vs Radford Highlander
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63623
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63623/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Atlanta Hawks vs Chicago Bull" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NBA",Atlanta Hawks vs Chicago Bull
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63629
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63629/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Charlotte Hornets vs Orlando Magic" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NBA",Charlotte Hornets vs Orlando Magic
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63637
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63637/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Indiana Pacers vs Los Angeles Clipper" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NBA",Indiana Pacers vs Los Angeles Clipper
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63632
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63632/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Illinois Fighting Illini vs Seattle Redhawk" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Illinois Fighting Illini vs Seattle Redhawk
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63635
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63635/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Montréal Canadiens vs Columbus Blue Jacket" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NHL",Montréal Canadiens vs Columbus Blue Jacket
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63636
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63636/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Villanova Wildcats vs Fairleigh Dickinson Knight" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Villanova Wildcats vs Fairleigh Dickinson Knight
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63634
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63634/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Tennessee Volunteers vs Norfolk State" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Tennessee Volunteers vs Norfolk State
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63628
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63628/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Rider Broncs vs Quinnipiac Bobcat" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Rider Broncs vs Quinnipiac Bobcat
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63642
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63642/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Mount St Mary's Mountaineers vs Marist Red Foxe" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Mount St Mary's Mountaineers vs Marist Red Foxe
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63647
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63647/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Merrimack Warriors vs Iona Gael" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Merrimack Warriors vs Iona Gael
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63641
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63641/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Indiana State Sycamores vs Drake Bulldog" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Indiana State Sycamores vs Drake Bulldog
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63646
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63646/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="New York Rangers vs Detroit Red Wing" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NHL",New York Rangers vs Detroit Red Wing
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63631
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63631/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Vermont Catamounts vs Western New England Golden Bear" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Vermont Catamounts vs Western New England Golden Bear
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63638
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63638/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Ottawa Senators vs Dallas Star" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NHL",Ottawa Senators vs Dallas Star
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63626
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63626/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Pittsburgh Penguins vs Carolina Hurricane" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NHL",Pittsburgh Penguins vs Carolina Hurricane
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63627
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63627/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Tampa Bay Lightning vs Nashville Predator" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NHL",Tampa Bay Lightning vs Nashville Predator
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63633
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63633/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Georgia Bulldogs vs North Florida Osprey" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Georgia Bulldogs vs North Florida Osprey
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63624
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63624/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Fairfield Stags vs Siena Saint" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Fairfield Stags vs Siena Saint
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63643
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63643/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Belmont Bruins vs Northern Iowa Panther" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Belmont Bruins vs Northern Iowa Panther
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63640
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63640/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Baylor Bears vs Mississippi Valley State Delta Devil" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA",Baylor Bears vs Mississippi Valley State Delta Devil
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63639
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63639/load-playlist
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Indiana Hoosiers vs Rutgers Scarlet Knight" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="NCAA, Women",Indiana Hoosiers vs Rutgers Scarlet Knight
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63625
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63625/load-playlist

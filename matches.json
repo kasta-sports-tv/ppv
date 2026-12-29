@@ -1,0 +1,1641 @@
+{
+  "source": "TheTVApp",
+  "updated_at": "2026-12-29T18:39:00-05:00",
+  "count": 66,
+  "events": [
+    {
+      "id": "9718925384",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Cincinnati Bearcats",
+      "away": "Bethune-Cookman Wildcats",
+      "title": "Cincinnati vs Bethune-Cookman",
+      "start_time": "2026-12-29T17:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "ESPN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63613/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63613"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/bethune-cookman-wildcats-cincinnati-bearcats/9718925384",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9735084576",
+      "sport": "CFB",
+      "league": "CFB",
+      "home": "Clemson",
+      "away": "Oklahoma St.",
+      "title": "Clemson vs Oklahoma St.",
+      "start_time": "2026-12-29T17:30:00-05:00",
+      "status": "live",
+      "channels": [
+        "ESPN window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63614/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63614"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/cfb/clemson-tigers-oklahoma-state-cowboys/9735084576",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9718948008",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Maryland Baltimore County Retrievers",
+      "away": "Coppin State Eagles",
+      "title": "Maryland Baltimore vs Coppin St.",
+      "start_time": "2026-12-29T18:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "ESPN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63644/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63644"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/coppin-state-eagles-maryland-baltimore-county-retrievers/9718948008",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:38:00-05:00"
+    },
+    {
+      "id": "9719621072",
+      "sport": "NCAA WOMEN",
+      "league": "NCAA, Women",
+      "home": "Michigan Wolverines",
+      "away": "Michigan State Spartans",
+      "title": "Michigan Wolverines vs Michigan State",
+      "start_time": "2026-12-29T18:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "FS1 window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63616/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63616"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa-women/michigan-wolverines-michigan-state-spartans/9719621072",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:38:00-05:00"
+    },
+    {
+      "id": "9719626728",
+      "sport": "NCAA WOMEN",
+      "league": "NCAA, Women",
+      "home": "Penn State Lady Lions",
+      "away": "Purdue Boilermakers",
+      "title": "Penn State vs Purdue Boilermakers",
+      "start_time": "2026-12-29T18:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "B1G+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63619/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63619"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa-women/penn-state-lady-lions-purdue-boilermakers/9719626728",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:38:00-05:00"
+    },
+    {
+      "id": "9718959320",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "South Carolina Gamecocks",
+      "away": "South Carolina State Bulldogs",
+      "title": "South Carolina vs South Carolina St.",
+      "start_time": "2026-12-29T18:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "SECN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63620/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63620"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/south-carolina-state-bulldogs-south-carolina-gamecocks/9718959320",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:38:00-05:00"
+    },
+    {
+      "id": "9718953664",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Rutgers Scarlet Knights",
+      "away": "Delaware State Hornets",
+      "title": "Rutgers vs Delaware State",
+      "start_time": "2026-12-29T18:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "Peacock window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63617/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63617"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/delaware-state-hornets-rutgers-scarlet-knights/9718953664",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9718942352",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Florida State Seminoles",
+      "away": "Syracuse Orange",
+      "title": "Florida St vs Syracuse",
+      "start_time": "2026-12-29T18:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "ACC NETWORK window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63615/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63615"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/florida-state-seminoles-syracuse-orange/9718942352",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9735152448",
+      "sport": "WORLD JUNIOR ICE HOCKEY CHAMPIONSHIPS",
+      "league": "World Junior Ice Hockey Championships, Group B window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https://gooz.aapmains.net/new-stream-embed/' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" } © 2026 TheTVApp. All rights reserved. Terms of Use Privacy Policy DMCA Contact Us About Us window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-97RQB7GYLC');",
+      "home": "Norway U20",
+      "away": "Canada U20",
+      "title": "Norway U20 vs Canada U20",
+      "start_time": "2026-12-29T18:00:00-05:00",
+      "status": "live",
+      "channels": [],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63621/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63621"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/u20-world-championship-group-b/norway-u20-canada-u20/9735152448",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9718931040",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Brown Bears",
+      "away": "Maine Black Bears",
+      "title": "Brown vs Maine",
+      "start_time": "2026-12-29T18:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "ESPN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63645/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63645"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/maine-black-bears-brown-bears/9718931040",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9718936696",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Florida Gators",
+      "away": "LIU Sharks",
+      "title": "Florida vs LIU",
+      "start_time": "2026-12-29T18:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "SEC NETWORK window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63618/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63618"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/liu-sharks-florida-gators/9718936696",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719655008",
+      "sport": "NCAA WOMEN",
+      "league": "NCAA, Women",
+      "home": "Ohio State Buckeyes",
+      "away": "Oregon Ducks",
+      "title": "Ohio State Buckeyes vs Oregon Ducks",
+      "start_time": "2026-12-29T18:30:00-05:00",
+      "status": "live",
+      "channels": [
+        "B1G+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63622/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63622"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa-women/oregon-ducks-ohio-state-buckeyes/9719655008",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:38:00-05:00"
+    },
+    {
+      "id": "9718964976",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Albany Great Danes",
+      "away": "Columbia Lions",
+      "title": "Albany NY vs Columbia",
+      "start_time": "2026-12-29T18:30:00-05:00",
+      "status": "live",
+      "channels": [
+        "ESPN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63648/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63648"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/albany-great-danes-columbia-lions/9718964976",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:38:00-05:00"
+    },
+    {
+      "id": "9718970632",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Maryland Terrapins",
+      "away": "Radford Highlanders",
+      "title": "Maryland vs Radford",
+      "start_time": "2026-12-29T18:30:00-05:00",
+      "status": "live",
+      "channels": [
+        "BTN window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63623/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63623"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/maryland-terrapins-radford-highlanders/9718970632",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:38:00-05:00"
+    },
+    {
+      "id": "9717867712",
+      "sport": "NBA",
+      "league": "NBA",
+      "home": "Atlanta Hawks",
+      "away": "Chicago Bulls",
+      "title": "Hawks vs Bulls",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "NBA League Pass window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63629/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63629"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/nba/atlanta-hawks-chicago-bulls/9717867712",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:38:00-05:00"
+    },
+    {
+      "id": "9717873368",
+      "sport": "NBA",
+      "league": "NBA",
+      "home": "Charlotte Hornets",
+      "away": "Orlando Magic",
+      "title": "Hornets vs Magic",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "NBA League Pass window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63637/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63637"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/nba/orlando-magic-charlotte-hornets/9717873368",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:38:00-05:00"
+    },
+    {
+      "id": "9717879024",
+      "sport": "NBA",
+      "league": "NBA",
+      "home": "Indiana Pacers",
+      "away": "Los Angeles Clippers",
+      "title": "Pacers vs Clippers",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "NBA League Pass",
+        "DAZN IND window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63632/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63632"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/nba/los-angeles-clippers-indiana-pacers/9717879024",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:38:00-05:00"
+    },
+    {
+      "id": "9718998912",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Illinois Fighting Illini",
+      "away": "Seattle Redhawks",
+      "title": "Illinois vs Seattle",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "B1G+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63635/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63635"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/seattle-redhawks-illinois-fighting-illini/9718998912",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "8620954384",
+      "sport": "NHL",
+      "league": "NHL",
+      "home": "Montréal Canadiens",
+      "away": "Columbus Blue Jackets",
+      "title": "Canadiens vs Blue Jackets",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "ESPN+",
+        "CBJNHL window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63636/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63636"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/nhl/montreal-canadiens-columbus-blue-jackets/8620954384",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719038504",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Villanova Wildcats",
+      "away": "Fairleigh Dickinson Knights",
+      "title": "Villanova vs Fairleigh Dickinson",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "truTV window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63634/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63634"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/fairleigh-dickinson-knights-villanova-wildcats/9719038504",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719032848",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Tennessee Volunteers",
+      "away": "Norfolk State",
+      "title": "Tennessee vs Norfolk St.",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "SECN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63628/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63628"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/norfolk-state-tennessee-volunteers/9719032848",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719027192",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Rider Broncs",
+      "away": "Quinnipiac Bobcats",
+      "title": "Rider vs Quinnipiac",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "ESPN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63642/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63642"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/quinnipiac-bobcats-rider-broncs/9719027192",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719021536",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Mount St Mary's Mountaineers",
+      "away": "Marist Red Foxes",
+      "title": "Mount St Mary's vs Marist",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "ESPN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63647/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63647"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/marist-red-foxes-mount-st-marys-mountaineers/9719021536",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719015880",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Merrimack Warriors",
+      "away": "Iona Gaels",
+      "title": "Merrimack vs Iona",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "ESPN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63641/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63641"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/merrimack-warriors-iona-gaels/9719015880",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719004568",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Indiana State Sycamores",
+      "away": "Drake Bulldogs",
+      "title": "Indiana State vs Drake",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "ESPN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63646/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63646"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/drake-bulldogs-indiana-state-sycamores/9719004568",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "8620960040",
+      "sport": "NHL",
+      "league": "NHL",
+      "home": "New York Rangers",
+      "away": "Detroit Red Wings",
+      "title": "Rangers vs Red Wings",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "ESPN+",
+        "MSG",
+        "DSN window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63631/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63631"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/nhl/new-york-rangers-detroit-red-wings/8620960040",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9718738736",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Vermont Catamounts",
+      "away": "Western New England Golden Bears",
+      "title": "Vermont vs Western New England Golden Bears",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "ESPN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63638/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63638"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/western-new-england-golden-bears-vermont-catamounts/9718738736",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "8620965696",
+      "sport": "NHL",
+      "league": "NHL",
+      "home": "Ottawa Senators",
+      "away": "Dallas Stars",
+      "title": "Senators vs Stars",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "ESPN+",
+        "Prime Video (Local) window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63626/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63626"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/nhl/ottawa-senators-dallas-stars/8620965696",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "8620971352",
+      "sport": "NHL",
+      "league": "NHL",
+      "home": "Pittsburgh Penguins",
+      "away": "Carolina Hurricanes",
+      "title": "Penguins vs Hurricanes",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "ESPN+",
+        "CARNHL window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63627/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63627"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/nhl/pittsburgh-penguins-carolina-hurricanes/8620971352",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "8620977008",
+      "sport": "NHL",
+      "league": "NHL",
+      "home": "Tampa Bay Lightning",
+      "away": "Nashville Predators",
+      "title": "Lightning vs Predators",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "ESPN+",
+        "Scripps Sports",
+        "The Spot - MTN window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63633/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63633"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/nhl/nashville-predators-tampa-bay-lightning/8620977008",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9718993256",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Georgia Bulldogs",
+      "away": "North Florida Ospreys",
+      "title": "Georgia Bulldogs vs North Florida",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "SECN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63624/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63624"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/north-florida-ospreys-georgia-bulldogs/9718993256",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9718987600",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Fairfield Stags",
+      "away": "Siena Saints",
+      "title": "Fairfield vs Siena",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "ESPN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63643/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63643"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/fairfield-stags-siena-saints/9718987600",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9718981944",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Belmont Bruins",
+      "away": "Northern Iowa Panthers",
+      "title": "Belmont vs Northern Iowa",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "ESPN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63640/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63640"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/belmont-bruins-northern-iowa-panthers/9718981944",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9718976288",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Baylor Bears",
+      "away": "Mississippi Valley State Delta Devils",
+      "title": "Baylor vs Mississippi Valley",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "ESPN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63639/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63639"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/mississippi-valley-state-delta-devils-baylor-bears/9718976288",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719677632",
+      "sport": "NCAA WOMEN",
+      "league": "NCAA, Women",
+      "home": "Indiana Hoosiers",
+      "away": "Rutgers Scarlet Knights",
+      "title": "Indiana Hoosiers vs Rutgers",
+      "start_time": "2026-12-29T19:00:00-05:00",
+      "status": "live",
+      "channels": [
+        "B1G+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [
+        {
+          "url": "https://chatgpt.hereisman.net/playlist/63625/load-playlist",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63625"
+        }
+      ],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa-women/rutgers-scarlet-knights-indiana-hoosiers/9719677632",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719117688",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Texas A&M Aggies",
+      "away": "Prairie View A&M Panthers",
+      "title": "Texas A&M vs Prairie View A&M",
+      "start_time": "2026-12-29T20:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "SECN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/prairie-view-a-and-m-panthers-texas-a-and-m-aggies/9719117688",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9717884680",
+      "sport": "NBA",
+      "league": "NBA",
+      "home": "Dallas Mavericks",
+      "away": "Miami Heat",
+      "title": "Mavericks vs Heat",
+      "start_time": "2026-12-29T20:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "NBC window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/nba/miami-heat-dallas-mavericks/9717884680",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "8620988320",
+      "sport": "NHL",
+      "league": "NHL",
+      "home": "Chicago Blackhawks",
+      "away": "Vegas Golden Knights",
+      "title": "Blackhawks vs Golden Knights",
+      "start_time": "2026-12-29T20:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "ESPN+",
+        "Scripps Sports",
+        "CHSN window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/nhl/vegas-golden-knights-chicago-blackhawks/8620988320",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "8620982664",
+      "sport": "NHL",
+      "league": "NHL",
+      "home": "Calgary Flames",
+      "away": "San Jose Sharks",
+      "title": "Flames vs Sharks",
+      "start_time": "2026-12-29T20:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "ESPN+",
+        "NBC Sports BA window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/nhl/san-jose-sharks-calgary-flames/8620982664",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719049816",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Arkansas Razorbacks",
+      "away": "Texas Rio Grande Valley Vaqueros",
+      "title": "Arkansas vs UTRGV",
+      "start_time": "2026-12-29T20:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "SECN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/texas-rio-grande-valley-vaqueros-arkansas-razorbacks/9719049816",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719066784",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Iowa State Cyclones",
+      "away": "New Hampshire Wildcats",
+      "title": "Iowa State vs New Hampshire",
+      "start_time": "2026-12-29T20:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "CBSSN window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/new-hampshire-wildcats-iowa-state-cyclones/9719066784",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719083752",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Miami Hurricanes",
+      "away": "North Carolina State Wolfpack",
+      "title": "Miami vs NC State",
+      "start_time": "2026-12-29T20:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "ACC NETWORK window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/miami-hurricanes-north-carolina-state-wolfpack/9719083752",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719123344",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Texas Longhorns",
+      "away": "Texas A&M–Commerce Lions",
+      "title": "Texas vs A&M–Commerce",
+      "start_time": "2026-12-29T20:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "SECN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/texas-a-and-m-commerce-lions-texas-longhorns/9719123344",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719061128",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Evansville Purple Aces",
+      "away": "Illinois State Redbirds",
+      "title": "Evansville vs Illinois State",
+      "start_time": "2026-12-29T20:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "ESPN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/evansville-purple-aces-illinois-state-redbirds/9719061128",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719106376",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Northwestern Wildcats",
+      "away": "Chicago State Cougars",
+      "title": "NW Wildcats vs Chicago State",
+      "start_time": "2026-12-29T20:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "NBCSN window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/chicago-state-cougars-northwestern-wildcats/9719106376",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719089408",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Michigan State Spartans",
+      "away": "Pennsylvania Quakers",
+      "title": "Michigan State vs Pennsylvania",
+      "start_time": "2026-12-29T20:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "FS1 window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/pennsylvania-quakers-michigan-state-spartans/9719089408",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9717890336",
+      "sport": "NBA",
+      "league": "NBA",
+      "home": "Memphis Grizzlies",
+      "away": "San Antonio Spurs",
+      "title": "Grizzlies vs Spurs",
+      "start_time": "2026-12-29T20:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "NBA League Pass",
+        "DAZN MEM window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/nba/san-antonio-spurs-memphis-grizzlies/9717890336",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719095064",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Minnesota Golden Gophers",
+      "away": "Texas San Antonio Roadrunners",
+      "title": "Minnesota vs UTSA",
+      "start_time": "2026-12-29T20:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "B1G+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/texas-san-antonio-roadrunners-minnesota-golden-gophers/9719095064",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719129000",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Vanderbilt Commodores",
+      "away": "Alcorn State Braves",
+      "title": "Vanderbilt vs Alcorn St.",
+      "start_time": "2026-12-29T20:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "SEC NETWORK window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/alcorn-state-braves-vanderbilt-commodores/9719129000",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9717895992",
+      "sport": "NBA",
+      "league": "NBA",
+      "home": "Oklahoma City Thunder",
+      "away": "Milwaukee Bucks",
+      "title": "Thunder vs Bucks",
+      "start_time": "2026-12-29T20:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "NBA League Pass",
+        "KSBI window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/nba/oklahoma-city-thunder-milwaukee-bucks/9717895992",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719705912",
+      "sport": "NCAA WOMEN",
+      "league": "NCAA, Women",
+      "home": "Nebraska Cornhuskers",
+      "away": "Washington Huskies",
+      "title": "Nebraska Cornhuskers vs Washington Huskies",
+      "start_time": "2026-12-29T20:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "B1G+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa-women/nebraska-cornhuskers-washington-huskies/9719705912",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9735141136",
+      "sport": "WORLD JUNIOR ICE HOCKEY CHAMPIONSHIPS",
+      "league": "World Junior Ice Hockey Championships, Group A window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https://gooz.aapmains.net/new-stream-embed/' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" } © 2026 TheTVApp. All rights reserved. Terms of Use Privacy Policy DMCA Contact Us About Us window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-97RQB7GYLC');",
+      "home": "Sweden U20",
+      "away": "Germany U20",
+      "title": "Sweden U20 vs Germany U20",
+      "start_time": "2026-12-29T20:30:00-05:00",
+      "status": "upcoming",
+      "channels": [],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/u20-world-championship-group-a/germany-u20-sweden-u20/9735141136",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719140312",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Iowa Hawkeyes",
+      "away": "South Dakota Coyotes",
+      "title": "Iowa Hawkeyes vs South Dakota",
+      "start_time": "2026-12-29T20:30:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "BTN window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/iowa-hawkeyes-south-dakota-coyotes/9719140312",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719134656",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Auburn Tigers",
+      "away": "Morgan State Bears",
+      "title": "Auburn vs Morgan State",
+      "start_time": "2026-12-29T20:30:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "SECN+ window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/auburn-tigers-morgan-state-bears/9719134656",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "8620993976",
+      "sport": "NHL",
+      "league": "NHL",
+      "home": "Colorado Avalanche",
+      "away": "St. Louis Blues",
+      "title": "Avalanche vs Blues",
+      "start_time": "2026-12-29T21:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "ESPN+",
+        "Altitude Sports",
+        "Blues App window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/nhl/st-louis-blues-colorado-avalanche/8620993976",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "8620999632",
+      "sport": "NHL",
+      "league": "NHL",
+      "home": "Utah Mammoth",
+      "away": "New Jersey Devils",
+      "title": "Mammoth vs Devils",
+      "start_time": "2026-12-29T21:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "ESPN+",
+        "MSGSN",
+        "Utah 16 window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/nhl/utah-mammoth-new-jersey-devils/8620999632",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9735090232",
+      "sport": "CFB",
+      "league": "CFB",
+      "home": "Oregon",
+      "away": "Houston",
+      "title": "Oregon vs Houston",
+      "start_time": "2026-12-29T21:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "ESPN window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/cfb/houston-cougars-oregon-ducks/9735090232",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "8621005288",
+      "sport": "NHL",
+      "league": "NHL",
+      "home": "Seattle Kraken",
+      "away": "Philadelphia Flyers",
+      "title": "Kraken vs Flyers",
+      "start_time": "2026-12-29T21:40:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "ESPN+",
+        "NBC Sports Phil",
+        "KONG window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/nhl/seattle-kraken-philadelphia-flyers/8621005288",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719202528",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "UCLA Bruins",
+      "away": "San Diego State Aztecs",
+      "title": "UCLA vs San Diego St",
+      "start_time": "2026-12-29T22:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "FS1 window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/san-diego-state-aztecs-ucla-bruins/9719202528",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719174248",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Alabama Crimson Tide",
+      "away": "Samford Bulldogs",
+      "title": "Alabama vs Samford",
+      "start_time": "2026-12-29T22:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "SEC NETWORK window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/samford-bulldogs-alabama-crimson-tide/9719174248",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9717907304",
+      "sport": "NBA",
+      "league": "NBA",
+      "home": "Sacramento Kings",
+      "away": "Philadelphia 76ers",
+      "title": "Kings vs 76ers",
+      "start_time": "2026-12-29T22:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "NBA League Pass window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/nba/philadelphia-76ers-sacramento-kings/9717907304",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9719208184",
+      "sport": "NCAA MEN",
+      "league": "NCAA",
+      "home": "Utah Utes",
+      "away": "Air Force Falcons",
+      "title": "Utah Utes vs Air Force",
+      "start_time": "2026-12-29T22:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "ESPN2 window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/ncaa/air-force-falcons-utah-utes/9719208184",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9717901648",
+      "sport": "NBA",
+      "league": "NBA",
+      "home": "Portland Trail Blazers",
+      "away": "Brooklyn Nets",
+      "title": "Trail Blazers vs Nets",
+      "start_time": "2026-12-29T22:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "NBA League Pass",
+        "KUNP 16 window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/nba/brooklyn-nets-portland-trail-blazers/9717901648",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "8621010944",
+      "sport": "NHL",
+      "league": "NHL",
+      "home": "Anaheim Ducks",
+      "away": "Toronto Maple Leafs",
+      "title": "Ducks vs Maple Leafs",
+      "start_time": "2026-12-29T22:00:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "ESPN+",
+        "KCOP window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/nhl/toronto-maple-leafs-anaheim-ducks/8621010944",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9717912960",
+      "sport": "NBA",
+      "league": "NBA",
+      "home": "Los Angeles Lakers",
+      "away": "Houston Rockets",
+      "title": "Lakers vs Rockets",
+      "start_time": "2026-12-29T22:30:00-05:00",
+      "status": "upcoming",
+      "channels": [
+        "NBC",
+        "Spectrum Sports Net window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https:",
+        "gooz.aapmains.net",
+        "new-stream-embed",
+        "' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" }"
+      ],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/nba/los-angeles-lakers-houston-rockets/9717912960",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    },
+    {
+      "id": "9735310816",
+      "sport": "WORLD JUNIOR ICE HOCKEY CHAMPIONSHIPS",
+      "league": "World Junior Ice Hockey Championships, Group B window.changeStream = function (streamId) { if (document.getElementsByClassName('selected-link').length) { document.getElementsByClassName('selected-link')[0].className = \"btn m-2 bb-btn\" } document.getElementById('cx-iframe').src = 'https://gooz.aapmains.net/new-stream-embed/' + streamId document.getElementById('stream-btn-' + streamId).className = \"selected-link btn m-2 bb-btn\" } © 2026 TheTVApp. All rights reserved. Terms of Use Privacy Policy DMCA Contact Us About Us window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-97RQB7GYLC');",
+      "home": "Norway U20",
+      "away": "Latvia U20",
+      "title": "Norway U20 vs Latvia U20",
+      "start_time": "2026-12-30T14:00:00-05:00",
+      "status": "upcoming",
+      "channels": [],
+      "streams": [],
+      "event_url": "https://new.thetvapp.plus/tv-live/u20-world-championship-group-b/norway-u20-latvia-u20/9735310816",
+      "logo": "https://files.catbox.moe/jd3pxq.png",
+      "tvg_id": "Live.Event.us",
+      "source": "THETVAPP",
+      "updated_at": "2026-12-29T18:39:00-05:00"
+    }
+  ]
+}
