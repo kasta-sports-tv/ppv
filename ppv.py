@@ -120,8 +120,25 @@ async def get_event_record(link, index: int) -> dict | None:
         event_url, index, headers={"Referer": BASE_URL}, log=log
     )
     if not page:
-        log.warning("Could not load event page: %s", event_url)
-        return None
+        log.warning("Could not load event page: %s; saving schedule-card data", event_url)
+        tvg_id, logo = leagues.get_tvg_info(category, f"{home} vs {away}")
+        return {
+            "id": event_id,
+            "sport": category,
+            "league": category,
+            "home": home,
+            "away": away,
+            "title": f"{home} vs {away}".strip(" vs"),
+            "start_time": None,
+            "status": "live" if re.search(r"\\bLIVE\\b", link.text(separator=" ", strip=True), flags=re.I) else "upcoming",
+            "channels": [],
+            "streams": [],
+            "event_url": event_url,
+            "logo": logo,
+            "tvg_id": tvg_id or "Live.Event.us",
+            "source": TAG,
+            "updated_at": Time.rn().isoformat(),
+        }
 
     page_soup = HTMLParser(page.content)
     page_text = clean_text(page_soup.body.text(separator=" ", strip=True) if page_soup.body else page_soup.text())
@@ -187,6 +204,13 @@ async def scrape() -> None:
     global matches
 
     log.info('Scanning TheTVApp schedule at "%s"', BASE_URL)
+    previous_cache = CACHE_FILE.load()
+    previous_by_id = {}
+    for old_item in previous_cache.values():
+        old_link = old_item.get("event_url") or old_item.get("link")
+        if old_link:
+            previous_by_id[event_id_from_url(old_link)] = old_item
+
     homepage = await network.request(BASE_URL, log=log)
     if not homepage:
         log.error("Homepage request failed; keeping the previous JSON data.")
@@ -228,6 +252,15 @@ async def scrape() -> None:
 
     # Keep the latest homepage snapshot, deduplicated by TheTVApp event ID.
     by_id = {item["id"]: item for item in records}
+    # Preserve previously discovered stream URLs if a temporary iframe request
+    # fails on this scan. A newly detected stream always replaces the old one.
+    for item in by_id.values():
+        previous = previous_by_id.get(item["id"], {})
+        if not item.get("streams") and previous.get("streams"):
+            item["streams"] = previous["streams"]
+        if not item.get("start_time") and previous.get("start_time"):
+            item["start_time"] = previous["start_time"]
+
     matches = sorted(
         by_id.values(),
         key=lambda item: item.get("start_time") or "9999",
