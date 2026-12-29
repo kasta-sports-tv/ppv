@@ -1,5 +1,7 @@
 import json
 import re
+import asyncio
+from functools import partial
 from datetime import datetime
 from zoneinfo import ZoneInfo
 from urllib.parse import urljoin, urlparse
@@ -192,6 +194,7 @@ async def scrape() -> None:
     links = soup.css('a[href*="/tv-live/"]')
     seen: set[str] = set()
     records: list[dict] = []
+    tasks = []
 
     # Revisit every listed event on each run. This is important: a scheduled
     # event may receive its player only shortly before kickoff.
@@ -202,14 +205,17 @@ async def scrape() -> None:
             continue
         seen.add(event_url)
 
-        record = await network.safe_process(
-            get_event_record,
-            link=link,
-            index=index,
+        handler = partial(get_event_record, link=link, index=index)
+        tasks.append(network.safe_process(
+            handler,
+            url_num=index,
             timeout_return=None,
             semaphore=network.HTTP_S,
             log=log,
-        )
+        ))
+
+    results = await asyncio.gather(*tasks)
+    for record in results:
         if record:
             records.append(record)
             log.info(
