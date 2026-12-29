@@ -48,7 +48,7 @@ async def main():
                     "source": "TheTVApp",
                     "updated_at": ppv.matches[0].get("updated_at"),
                     "count": len(ppv.matches),
-                    "events": matches,
+                    "events": ppv.matches,
                 },
                 ensure_ascii=False,
                 indent=2,
@@ -64,7 +64,7 @@ async def main():
 
         log.info(
             "Saved matches.json: %s events; playlist.m3u: %s unique streams",
-            len(matches), stream_count,
+            len(ppv.matches), stream_count,
         )
     finally:
         await network.close()
