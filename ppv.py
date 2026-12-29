@@ -31,28 +31,30 @@ def event_id_from_url(url: str) -> str:
 
 def parse_card_text(text: str, sport_slug: str) -> tuple[str, str, str]:
     text = clean_text(text)
-    text = re.sub(r"\s*(?:●\s*)?LIVE\s*Watch\s*$", "", text, flags=re.I)
-    text = re.sub(r"\s*Watch\s*$", "", text, flags=re.I)
+    text = re.sub(r"\\s*(?:●\\s*)?LIVE\\s*Watch\\s*$", "", text, flags=re.I)
+    text = re.sub(r"\\s*Watch\\s*$", "", text, flags=re.I)
 
-    # Homepage cards begin with a category label (NBA, NHL, NCAA Men, etc.).
-    category = sport_slug.replace("-", " ").upper()
-    if text:
-        text = re.sub(r"^(?:NBA|MLB|NHL|NFL|CFB|NCAAF|NCAAB|F1|WWE|MMA|BOXING|SOCCER|NCAA\s+(?:MEN|WOMEN)|WORLD JUNIOR ICE HOCKEY CHAMPIONSHIPS)\s+", "", text, flags=re.I)
+    label = re.match(
+        r"^(NBA|MLB|NHL|NFL|CFB|NCAAF|NCAAB|F1|WWE|MMA|BOXING|SOCCER|NCAA\\s+(?:MEN|WOMEN)|WORLD JUNIOR ICE HOCKEY CHAMPIONSHIPS)\\s+",
+        text,
+        flags=re.I,
+    )
+    category = label.group(1).upper() if label else sport_slug.replace("-", " ").upper()
+    if label:
+        text = text[label.end():]
 
-    # Remove the displayed start time/date from the end of upcoming cards.
     text = re.sub(
-        r"\s+\d{1,2}:\d{2}\s*(?:AM|PM)\s*ET(?:\s+[A-Za-z]{3}\s+\d{1,2})?\s*$",
+        r"\\s+\\d{1,2}:\\d{2}\\s*(?:AM|PM)\\s*ET(?:\\s+[A-Za-z]{3}\\s+\\d{1,2})?\\s*$",
         "",
         text,
         flags=re.I,
     )
     text = clean_text(text)
     if " vs " in text.lower():
-        home, away = re.split(r"\s+vs\s+", text, maxsplit=1, flags=re.I)
+        home, away = re.split(r"\\s+vs\\s+", text, maxsplit=1, flags=re.I)
     else:
         home, away = text, ""
     return category, clean_text(home), clean_text(away)
-
 
 def parse_start_time(text: str) -> str | None:
     match = re.search(
