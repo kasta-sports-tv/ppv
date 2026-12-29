@@ -1,19 +1,21 @@
-name: Update TheTVApp playlist
+name: Update TheTVApp matches
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "*/5 * * * *"
 
 permissions:
   contents: write
 
 concurrency:
-  group: ppv-thetvapp-playlist
+  group: ppv-thetvapp-matches
   cancel-in-progress: true
 
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -28,17 +30,17 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Scan TheTVApp and build M3U
+      - name: Scan TheTVApp and build JSON
         run: python ppv_runner.py
 
-      - name: Commit playlist and cache
+      - name: Commit matches, playlist and cache
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add playlist.m3u data/cache.json
+          git add matches.json playlist.m3u data/cache.json
           if ! git diff --cached --quiet; then
-            git commit -m "Update TheTVApp playlist"
+            git commit -m "Update TheTVApp matches"
             git push
           else
-            echo "No playlist/cache changes."
+            echo "No matches/cache changes."
           fi
