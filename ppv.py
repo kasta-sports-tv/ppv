@@ -209,7 +209,13 @@ async def scrape() -> None:
     for old_item in previous_cache.values():
         old_link = old_item.get("event_url") or old_item.get("link")
         if old_link:
-            previous_by_id[event_id_from_url(old_link)] = old_item
+            previous_by_id[event_id_from_url(old_link)] = {
+                **old_item,
+                "streams": old_item.get("streams") or (
+                    [{"url": old_item["source"], "referer": old_item.get("refer")}]
+                    if old_item.get("source") else []
+                ),
+            }
 
     homepage = await network.request(BASE_URL, log=log)
     if not homepage:
