@@ -2,7 +2,7 @@ import asyncio
 import json
 from pathlib import Path
 
-from ppv import matches, scrape
+import ppv
 from utils import get_logger, network
 
 log = get_logger("matches")
@@ -36,9 +36,9 @@ def build_playlist(events):
 
 async def main():
     try:
-        await scrape()
+        await ppv.scrape()
 
-        if not matches:
+        if not ppv.matches:
             log.warning("No new snapshot generated; leaving existing output files untouched.")
             return
 
@@ -46,8 +46,8 @@ async def main():
             json.dumps(
                 {
                     "source": "TheTVApp",
-                    "updated_at": matches[0].get("updated_at"),
-                    "count": len(matches),
+                    "updated_at": ppv.matches[0].get("updated_at"),
+                    "count": len(ppv.matches),
                     "events": matches,
                 },
                 ensure_ascii=False,
@@ -56,7 +56,7 @@ async def main():
             encoding="utf-8",
         )
 
-        playlist, stream_count = build_playlist(matches)
+        playlist, stream_count = build_playlist(ppv.matches)
         Path("playlist.m3u").write_text(
             "\n".join(playlist) + "\n",
             encoding="utf-8",
