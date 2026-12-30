@@ -449,50 +449,6 @@
 
 
 
-	(function(){
-		if (!STREAM_KEY) return;
-		const sid = ((window.crypto && crypto.randomUUID) ? crypto.randomUUID() : Math.random().toString(36).slice(2) + Date.now().toString(36)).replace(/[^a-z0-9]/gi, '').slice(0, 32);
-		const site = CFG.site, sig = CFG.sig;
-		let anc = '';
-		if (!site) { try { const ao = window.location.ancestorOrigins; if (ao && ao.length) anc = new URL(ao[0]).hostname.toLowerCase().replace(/^www\./, '').replace(/[^a-z0-9.-]/g, '').slice(0, 80); } catch (e) {} }
-		const BEAT_URL = CFG.beatUrl;
-		function beat() {
-			const mode = curTok ? 'o' : 'd';   // РЅРµС‚ С‚РѕРєРµРЅР° = РїРѕС‚РѕРє РЅРµ С‡РµСЂРµР· РЅР°С€ СЃРµСЂРІРµСЂ
-			if (video.paused || video.ended || unavailable || !hasPlayed) return;
-			const tid = (/token=([A-Za-z0-9_-]{22})/.exec(curTok) || [])[1] || '';
-			new Image().src = BEAT_URL + '?k=' + encodeURIComponent(STREAM_KEY) + '&m=' + mode + '&s=' + sid + '&h=' + encodeURIComponent(site) + '&g=' + sig + (anc ? '&a=' + encodeURIComponent(anc) : '') + '&t=' + tid + '&_=' + Date.now();
-		}
-		video.addEventListener('playing', beat);
-		setInterval(beat, 15000);
-	})();
-
-	// ---- СЃС‚РѕСЂРѕР¶ РїРѕС‚РѕРєР°: РµСЃР»Рё РєР°СЂС‚РёРЅРєР° Р·Р°СЃС‚С‹Р»Р° (РєСЂСѓС‚РёС‚СЃСЏ СЃРїРёРЅРЅРµСЂ, Р° РєР°РґСЂС‹ РЅРµ РёРґСѓС‚), РїР»РµРµСЂ СЃР°Рј РѕР¶РёРІР°РµС‚ ----
-	// 8 СЃ Р±РµР· РґРІРёР¶РµРЅРёСЏ: СѓР±РёСЂР°РµРј СЂРµРєР»Р°РјСѓ, РїРѕРґС‚Р°Р»РєРёРІР°РµРј Р·Р°РіСЂСѓР·РєСѓ Рё РїСЂС‹РіР°РµРј РЅР° В«Р¶РёРІРѕР№В» РєСЂР°Р№;
-	// 16 СЃ (30 СЃ, РµСЃР»Рё РїРѕС‚РѕРє РµС‰С‘ РЅРё СЂР°Р·Сѓ РЅРµ РёРіСЂР°Р»): РїРѕР»РЅРѕРµ РїРµСЂРµРїРѕРґРєР»СЋС‡РµРЅРёРµ СЃ РЅРѕРІС‹Рј С‚РѕРєРµРЅРѕРј.
-	(function(){
-		let lastT = -1, stuck = 0;
-		setInterval(() => {
-			if (unavailable || video.paused || video.ended) { stuck = 0; lastT = -1; return; }
-			const t = video.currentTime;
-			if (t !== lastT) { lastT = t; stuck = 0; return; }
-			stuck++;
-			if (stuck === 8) {
-				console.warn('[PLAYER] РєР°РґСЂ РЅРµ РёРґС‘С‚ 8 СЃ, РїСЂРѕР±СѓСЋ РїРѕРґС‚РѕР»РєРЅСѓС‚СЊ');
-				try {
-					if (hls) {
-						hls.startLoad();
-						if (hls.liveSyncPosition) video.currentTime = hls.liveSyncPosition;
-					}
-				} catch (e) {}
-				safePlay().catch(() => {});
-			}
-			if (stuck >= (hasPlayed ? 16 : 30)) {
-				stuck = 0; lastT = -1;
-				console.warn('[PLAYER] Р·Р°РІРёСЃ, РїРµСЂРµРїРѕРґРєР»СЋС‡Р°СЋ');
-				onFail(initPlayer);
-			}
-		}, 1000);
-	})();
 
 	initPlayer();
 })();
